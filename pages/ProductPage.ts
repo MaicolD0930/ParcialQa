@@ -14,7 +14,7 @@ export class ProductPage {
     this.quantityInput = page.getByTestId('quantity');
     this.increaseQuantityButton = page.getByTestId('increase-quantity');
     this.addToCartButton = page.getByTestId('add-to-cart');
-    this.confirmationAlert = page.getByRole('alert');
+    this.confirmationAlert = page.getByRole('alert', { name: 'Product added to shopping cart.' });
     this.cartQuantityBadge = page.getByTestId('cart-quantity');
     this.cartLink = page.getByTestId('nav-cart');
   }
