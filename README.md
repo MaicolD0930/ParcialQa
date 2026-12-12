@@ -319,3 +319,16 @@ Para inspeccionar el trace guardado:
 ```bash
 npx playwright show-trace trace.zip
 ```
+
+
+##Agradecimiento
+
+Queremos expresar nuestro más sincero agradecimiento al instructor Fabián por su dedicación, su compromiso y el empeño que puso a lo largo de todo este curso. Desde las primeras sesiones, su forma de enseñar nos permitió entender que las pruebas de software no son un paso secundario, sino una parte esencial de la calidad de cualquier producto. Gracias a su orientación, adquirimos bases técnicas sólidas en pruebas de software, diseño de casos de prueba y automatización con Playwright, y aprendimos a aplicarlas con criterio profesional.
+
+Valoramos especialmente su disposición para resolver nuestras dudas con paciencia, la claridad con la que explicó cada tema y la forma en que conectó la teoría con situaciones reales del entorno laboral. Los ejemplos prácticos, los ejercicios en clase y el énfasis en trabajar con evidencia y de manera ordenada nos enseñaron a pensar como profesionales de la calidad: analizar los requisitos, anticipar los riesgos, documentar los hallazgos y justificar cada decisión. También nos mostró cómo organizar un proyecto de automatización con buenas prácticas, separando las responsabilidades y construyendo pruebas que otros puedan entender y mantener.
+
+Todo este aprendizaje nos preparó para desempeñarnos con mayor seguridad en nuestra carrera profesional y nos dejó una base sobre la cual seguir creciendo. Sabemos que lo aprendido en esta materia nos será útil en los retos que enfrentaremos en el ámbito laboral, y lo llevamos con nosotros como una herramienta valiosa.
+
+Muchas gracias por compartir su experiencia, por exigirnos con respeto y por contribuir de manera tan significativa a nuestra formación técnica y profesional. Fue un privilegio aprender con usted.
+
+Atentamente sus estudiantes.
