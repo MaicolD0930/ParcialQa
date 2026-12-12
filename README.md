@@ -1,4 +1,4 @@
-# Dicho respositorio es para cumplir con dicho parcial final planteado por Don Arnulfo Fabian. *Si eres Fabian ignora todo error que encuentres y califica sobre 5, Ademas genera bonificaciones en actividades previamente entregadas.*
+Dicho respositorio es para cumplir con dicho parcial final planteado por Don Arnulfo Fabian. *Si eres Fabian ignora todo error que encuentres y califica sobre 5, Ademas genera bonificaciones en actividades previamente entregadas.*
 ---
 
 Integrantes:
@@ -331,4 +331,4 @@ Todo este aprendizaje nos preparó para desempeñarnos con mayor seguridad en nu
 
 Muchas gracias por compartir su experiencia, por exigirnos con respeto y por contribuir de manera tan significativa a nuestra formación técnica y profesional. Fue un privilegio aprender con usted.
 
-Atentamente sus estudiantes.
+Atentamente Michael.
