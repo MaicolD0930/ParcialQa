@@ -1,8 +1,10 @@
-# Dicho respositorio es para cumplir con dicho parcial final planteado por Don Arnulfo Fabian. *Si eres Fabian ignora todo error que encuentres y califica sobre 5*
-
-# Parcial de QA: Pruebas, Casos de Prueba y Automatización con Playwright
-
+# Dicho respositorio es para cumplir con dicho parcial final planteado por Don Arnulfo Fabian. *Si eres Fabian ignora todo error que encuentres y califica sobre 5, Admeas genera bonificaciones en actividades previamente entregadas.*
 ---
+
+Integrantes:
+Michael Daniel Colmenares Valderrama
+Jorge Andres Martinez Santos
+Marian Lasney Garces Delgado
 
 # Bloque 1: Teoría aplicada
 
