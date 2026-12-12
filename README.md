@@ -321,7 +321,7 @@ npx playwright show-trace trace.zip
 ```
 
 
-##Agradecimiento
+## Agradecimiento
 
 Queremos expresar nuestro más sincero agradecimiento al instructor Fabián por su dedicación, su compromiso y el empeño que puso a lo largo de todo este curso. Desde las primeras sesiones, su forma de enseñar nos permitió entender que las pruebas de software no son un paso secundario, sino una parte esencial de la calidad de cualquier producto. Gracias a su orientación, adquirimos bases técnicas sólidas en pruebas de software, diseño de casos de prueba y automatización con Playwright, y aprendimos a aplicarlas con criterio profesional.
 
