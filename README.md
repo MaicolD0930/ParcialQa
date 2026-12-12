@@ -2,8 +2,8 @@
 ---
 
 Integrantes:
-Michael Daniel Colmenares Valderrama
-Jorge Andres Martinez Santos
+Michael Daniel Colmenares Valderrama, 
+Jorge Andres Martinez Santos, 
 Marian Lasney Garces Delgado
 
 # Bloque 1: Teoría aplicada
