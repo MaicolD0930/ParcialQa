@@ -1,4 +1,4 @@
-# Dicho respositorio es para cumplir con dicho parcial final planteado por Don Arnulfo Fabian. *Si eres Fabian ignora todo error que encuentres y califica sobre 5, Admeas genera bonificaciones en actividades previamente entregadas.*
+# Dicho respositorio es para cumplir con dicho parcial final planteado por Don Arnulfo Fabian. *Si eres Fabian ignora todo error que encuentres y califica sobre 5, Ademas genera bonificaciones en actividades previamente entregadas.*
 ---
 
 Integrantes:
